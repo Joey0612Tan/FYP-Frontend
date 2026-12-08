@@ -1,6 +1,6 @@
 <?php
 $host = "mysql-bff3581-fyp-ai-project.d.aivencloud.com";
-$port = "20090";
+$port = "20089";
 $user = "avnadmin";
 $pass = "AVNS_XKCyPutVMtlvtPhs03c";
 $db = "defaultdb";
